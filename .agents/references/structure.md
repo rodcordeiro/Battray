@@ -1,5 +1,6 @@
 ﻿# Estrutura de Battray.sln
 
+- No Core, `Devices/` mant?m o cat?logo, `Discovery/` agrupa e classifica perif?ricos e `Windows/` encapsula SetupAPI.
 - `Battray.Core/Providers/` contém o contrato comum e os provedores Logitech e AULA que usam HidSharp.
 - `Battray.Tray/` reúne o ciclo de vida em `TrayContext.cs` e a apresentação em `IconRenderer.cs` e `DeviceIcons.cs`.
 - `Battray.Cli/Program.cs` formata os resultados no terminal.

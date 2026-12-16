@@ -4,7 +4,11 @@
 
 **Português** · [English](README.en.md)
 
-Mostra na bandeja do Windows a bateria do mouse **Logitech PRO X Superlight 2** e do teclado **AULA F75**, sem precisar do G HUB nem do driver da AULA.
+Esta vers?o do [Battray](https://github.com/dellabeneta/Battray) acompanha perif?ricos Bluetooth na bandeja do Windows junto com o Logitech PRO X Superlight 2 e o AULA F75.
+
+Emparelhe o dispositivo no Windows e clique em **Atualizar agora**. A consulta funciona offline e depende do percentual exposto pelo Windows e pelo driver. O aplicativo tamb?m atualiza ao voltar da suspens?o. O Windows pode fornecer um valor em cache. Uma leitura de 100% por si s? n?o confirma carga completa.
+
+O Battray detectou o LIFT B e o KD-780 automaticamente. Os perfis do mesmo fone usam um ?nico ?cone quando o Windows informa um identificador de cont?iner comum. Na primeira descoberta, dispositivos sem propriedade de bateria ficam de fora. Mesmo sem dispositivos vis?veis, um ?cone mant?m o menu acess?vel. Veja o [relat?rio de valida??o](docs/validacao-bluetooth.md).
 
 ![Ícones da bandeja em cada estado](docs/img/tray-icons.png)
 
@@ -20,7 +24,7 @@ Cada dispositivo tem um ícone, e a cor indica o nível:
 
 ## Como usar
 
-- **Parar o mouse sobre o ícone:** mostra a porcentagem, o status e a legenda das cores.
+- **Parar o mouse sobre o ícone:** mostra a porcentagem, a disponibilidade e o hor?rio da ?ltima leitura v?lida.
 - **Clicar com o botão esquerdo:** lê a bateria na hora. Sem clicar, a leitura acontece a cada 2 minutos.
 - **Clicar com o botão direito:** abre o menu com a hora da última leitura, *Atualizar agora*, *Iniciar com o Windows* e *Sair*.
 
@@ -30,6 +34,8 @@ Há também uma versão de terminal, que lê uma vez e sai:
 > Battray-cli.exe
 Superlight 2: 89% (descarregando)
 AULA F75: 88% (descarregando)
+LIFT B: 70%
+KD-780: 90%
 ```
 
 ## Dispositivos compatíveis
@@ -47,7 +53,7 @@ O F75 só é lido com a chave em **2.4 GHz**. Os modos Bluetooth e cabo não sã
 Você precisa do Windows 64 bits e do [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ```powershell
-git clone https://github.com/dellabeneta/Battray.git
+git clone https://github.com/rodcordeiro/Battray.git
 cd Battray
 dotnet publish Battray.Tray -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o dist
 dotnet publish Battray.Cli -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o dist

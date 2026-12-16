@@ -6,7 +6,7 @@
 
 | Folder | Content |
 |---|---|
-| `Battray.Core` | battery reading, one class per manufacturer |
+| `Battray.Core` | catalog, PnP discovery and providers |
 | `Battray.Tray` | system tray app (WinForms) |
 | `Battray.Cli` | terminal version |
 | `assets` | program icon and its generator (`IconGen`) |
@@ -15,11 +15,9 @@ The executables' version, company and copyright are set in `Directory.Build.prop
 
 ## Adding a device
 
-1. In `Battray.Core/Providers`, create a class that implements `IBatteryProvider`. Its `ReadBattery()` method returns the percentage and status, or `null` if the device does not answer.
-2. Add the class to the `devices` list in `Battray.Tray/TrayContext.cs` and to the `providers` list in `Battray.Cli/Program.cs`.
-3. If it is neither a mouse nor a keyboard, draw a new icon in `Battray.Tray/DeviceIcons.cs`.
+For Bluetooth, inspect `Windows/WindowsDeviceProperties.cs` and `Discovery/BluetoothDeviceDiscovery.cs` in the Core. SetupAPI reads present nodes across classes. The KD-780 reports its category on Bluetooth and its battery on System. Group by valid `ContainerId`, falling back to the instance ID. Keep hardware identifiers out of logs.
 
-`ReadBattery()` runs off the UI thread and may take a few seconds. Windows limits the icon tooltip to 127 characters, and the legend already uses most of that, so keep names short.
+For a custom protocol, implement `IBatteryProvider` and register it in `Devices/DeviceCatalog.cs` for both clients. Return null for an unavailable reading. Preserve zero as a valid percentage. Check the CLI and tray using the [validation report](validacao-bluetooth.md).
 
 ## Reading the Superlight 2
 
