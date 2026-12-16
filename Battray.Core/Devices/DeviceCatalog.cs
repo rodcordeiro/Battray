@@ -1,11 +1,11 @@
-﻿using Battray.Discovery;
+using Battray.Discovery;
 using Battray.Providers;
 using Battray.Windows;
 using System.Diagnostics;
 
 namespace Battray.Devices;
 
-public sealed record DeviceSample(BatteryDevice Device, BatteryReading? Reading, bool Dynamic);
+public sealed record DeviceSample(BatteryDevice Device, BatteryReading? Reading, bool Dynamic, DateTime QueriedAt = default);
 
 /// <summary>Catálogo por sessão. O consumidor serializa atualizações e tentativas rápidas.</summary>
 public sealed class DeviceCatalog
@@ -56,7 +56,7 @@ public sealed class DeviceCatalog
                 string? path = device.Provider == _mouse ? _mouse.LastDevicePath : _keyboard.LastDevicePath;
                 device = device with { ContainerId = FindContainer(path) };
             }
-            samples[i] = new(device, reading, dynamicDevice);
+            samples[i] = new(device, reading, dynamicDevice, previous?.Reading is null ? DateTime.Now : previous.QueriedAt);
         });
         _last = samples;
         return Consolidate(samples);

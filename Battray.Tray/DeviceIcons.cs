@@ -1,3 +1,4 @@
+using Battray.Devices;
 using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.Drawing.Text;
@@ -5,7 +6,7 @@ using Battray.Providers;
 
 namespace Battray.Tray;
 
-public enum DeviceKind { Mouse, Keyboard }
+
 
 public enum GlyphStyle
 {
