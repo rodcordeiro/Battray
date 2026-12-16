@@ -21,7 +21,8 @@ public sealed class DeviceCatalog
     /// <summary>Descobre novamente ou repete apenas consultas indisponíveis.</summary>
     public DeviceSample[] Refresh(bool onlyMissing = false)
     {
-        if (!onlyMissing || DiscoveryFailed)
+        bool rediscover = !onlyMissing || DiscoveryFailed;
+        if (rediscover)
         {
             try
             {
@@ -45,21 +46,30 @@ public sealed class DeviceCatalog
         ];
         var devices = originals.Concat(_known.Values).ToArray();
         var samples = new DeviceSample[devices.Length];
-        Parallel.For(0, devices.Length, i =>
+        // A identidade do HID só é conhecida após a consulta. Finalize os originais antes das alternativas.
+        Parallel.For(0, originals.Length, Sample);
+        Parallel.For(originals.Length, devices.Length, Sample);
+        _last = samples;
+        return Consolidate(samples);
+
+        void Sample(int i)
         {
             var device = devices[i];
             bool dynamicDevice = i >= originals.Length;
-            var previous = onlyMissing ? _last.FirstOrDefault(s => s.Device.Id == device.Id) : null;
-            var reading = dynamicDevice && DiscoveryFailed ? null : previous?.Reading ?? Read(device.Provider);
+            var previous = onlyMissing && !rediscover ? _last.FirstOrDefault(s => s.Device.Id == device.Id) : null;
+            bool hasSpecific = dynamicDevice && device.ContainerId != null &&
+                samples.Take(originals.Length).Any(s => s.Device.ContainerId == device.ContainerId && s.Reading != null);
+            var reading = dynamicDevice && (DiscoveryFailed || hasSpecific) ? null : previous?.Reading ?? Read(device.Provider);
             if (!dynamicDevice)
             {
                 string? path = device.Provider == _mouse ? _mouse.LastDevicePath : _keyboard.LastDevicePath;
-                device = device with { ContainerId = FindContainer(path) };
+                var container = FindContainer(path);
+                if (container is null && reading is null)
+                    container = _last.FirstOrDefault(s => s.Device.Id == device.Id)?.Device.ContainerId;
+                device = device with { ContainerId = container };
             }
             samples[i] = new(device, reading, dynamicDevice, previous?.Reading is null ? DateTime.Now : previous.QueriedAt);
-        });
-        _last = samples;
-        return Consolidate(samples);
+        }
     }
 
     // Compara o caminho HID efetivamente aberto com a instância completa, sem adivinhar pelo VID/PID.

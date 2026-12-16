@@ -1,4 +1,4 @@
-﻿using System.ComponentModel;
+using System.ComponentModel;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text;
@@ -37,7 +37,10 @@ internal static class WindowsDeviceProperties
                 throw new Win32Exception(error);
             }
             if (!SetupDiGetDeviceInstanceIdW(set, ref info, id, (uint)id.Capacity, out _))
-                throw new Win32Exception(Marshal.GetLastWin32Error());
+            {
+                Trace.TraceWarning("Instância PnP indisponível durante a enumeração.");
+                continue;
+            }
 
             ReadOnlySpan<byte> Read(PropertyKey key, uint type) => Property(set, ref info, key, type, buffer);
             string Text(PropertyKey key, uint type = 0x12) => Encoding.Unicode.GetString(Read(key, type)).TrimEnd('\0');

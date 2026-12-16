@@ -1,4 +1,4 @@
-﻿using Battray.Devices;
+using Battray.Devices;
 using Battray.Providers;
 using Battray.Windows;
 
@@ -21,14 +21,19 @@ internal static class BluetoothDeviceDiscovery
         {
             var bluetooth = group.Where(IsBluetooth).OrderByDescending(n => n.Connected)
                 .ThenByDescending(n => n.InstanceId.Contains(@"\DEV_", StringComparison.OrdinalIgnoreCase)).ToArray();
-            if (bluetooth.Length == 0 || bluetooth[0].Connected == false) continue;
+            if (bluetooth.Length == 0 || (bluetooth.Any(n => n.Connected == false) && !bluetooth.Any(n => n.Connected == true))) continue;
 
             var instances = group.Where(n => n.Percent.HasValue && n.Connected != false)
                 .OrderByDescending(n => n.Connected).ThenBy(n => n.InstanceId, StringComparer.OrdinalIgnoreCase)
                 .Select(n => n.InstanceId).ToArray();
             if (instances.Length == 0)
             {
-                if (known != null && known.TryGetValue(group.Key, out var previous)) yield return previous;
+                if (known != null && known.TryGetValue(group.Key, out var previous))
+                {
+                    // Uma interface removida pode conservar um percentual em cache no Windows.
+                    var present = group.Where(n => n.Connected != false).Select(n => n.InstanceId).ToArray();
+                    yield return previous with { Provider = new BluetoothBatteryProvider(previous.Name, present) };
+                }
                 continue;
             }
 

@@ -1,4 +1,4 @@
-﻿using Battray.Devices;
+using Battray.Devices;
 using Battray.Providers;
 using Microsoft.Win32;
 
@@ -32,6 +32,7 @@ internal sealed class TrayContext : ApplicationContext
         _timer.Start();
         _dispatcher.CreateControl();
         SystemEvents.DisplaySettingsChanged += OnDisplayChanged;
+        SystemEvents.PowerModeChanged += OnPowerModeChanged;
         Show("menu", DeviceKind.Battery, null, "Battray — consultando…");
         RefreshAll();
     }
@@ -72,10 +73,11 @@ internal sealed class TrayContext : ApplicationContext
         foreach (var sample in samples)
         {
             var device = sample.Device;
-            if (!sample.Dynamic && sample.Reading is null && !_icons.ContainsKey(device.Id)) continue;
-            active.Add(device.Id);
-            if (sample.Reading != null) _lastSuccess[device.Id] = sample.QueriedAt;
-            Show(device.Id, device.Kind, sample.Reading, Tooltip(sample, _lastSuccess.GetValueOrDefault(device.Id)));
+            string key = device.ContainerId?.ToString() ?? device.Id;
+            if (!sample.Dynamic && sample.Reading is null && !_icons.ContainsKey(key)) continue;
+            active.Add(key);
+            if (sample.Reading != null) _lastSuccess[key] = sample.QueriedAt;
+            Show(key, device.Kind, sample.Reading, Tooltip(sample, _lastSuccess.GetValueOrDefault(key)));
         }
         if (active.Count == 0)
         {
@@ -137,6 +139,11 @@ internal sealed class TrayContext : ApplicationContext
 
     private void OnDisplayChanged(object? sender, EventArgs e) => RequestRefresh();
 
+    private void OnPowerModeChanged(object? sender, PowerModeChangedEventArgs e)
+    {
+        if (e.Mode == PowerModes.Resume) RequestRefresh();
+    }
+
     private void RequestRefresh()
     {
         try { _dispatcher.BeginInvoke((Action)(() => RefreshAll())); }
@@ -147,6 +154,7 @@ internal sealed class TrayContext : ApplicationContext
     {
         _closed = true;
         SystemEvents.DisplaySettingsChanged -= OnDisplayChanged;
+        SystemEvents.PowerModeChanged -= OnPowerModeChanged;
         _timer.Dispose();
         _retry.Dispose();
         foreach (var id in _icons.Keys.ToArray()) Remove(id);
