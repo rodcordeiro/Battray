@@ -13,6 +13,7 @@ public sealed class DeviceCatalog
     private readonly LogitechProvider _mouse = new();
     private readonly AulaProvider _keyboard = new();
     private Dictionary<string, BatteryDevice> _known = new(StringComparer.OrdinalIgnoreCase);
+    private bool _incomplete;
     private List<DeviceNode> _nodes = [];
     private DeviceSample[] _last = [];
 
@@ -21,14 +22,21 @@ public sealed class DeviceCatalog
     /// <summary>Descobre novamente ou repete apenas consultas indisponíveis.</summary>
     public DeviceSample[] Refresh(bool onlyMissing = false)
     {
-        bool rediscover = !onlyMissing || DiscoveryFailed;
+        bool rediscover = !onlyMissing || DiscoveryFailed || _incomplete;
         if (rediscover)
         {
             try
             {
-                var nodes = WindowsDeviceProperties.Enumerate();
-                _known = BluetoothDeviceDiscovery.Discover(nodes, _known)
+                var nodes = WindowsDeviceProperties.Enumerate(out _incomplete);
+                var discovered = BluetoothDeviceDiscovery.Discover(nodes, _known)
                     .ToDictionary(d => d.Id, StringComparer.OrdinalIgnoreCase);
+                if (_incomplete)
+                {
+                    // Sem o ID de um dos nós, a ausência no resultado não comprova remoção.
+                    foreach (var (id, previous) in _known)
+                        discovered.TryAdd(id, previous with { Provider = new BluetoothBatteryProvider(previous.Name, []) });
+                }
+                _known = discovered;
                 _nodes = nodes;
                 DiscoveryFailed = false;
             }
