@@ -17,7 +17,7 @@ public enum GlyphStyle
     Bar,       // 5: silhueta + barrinha de nível
 }
 
-/// <summary>Ícones 16×16 de mouse e teclado, desenhados pixel a pixel. A cor indica o nível.</summary>
+/// <summary>Ícones 16×16 por categoria, desenhados pixel a pixel. A cor indica o nível.</summary>
 internal static class DeviceIcons
 {
     private static readonly Color White = Color.White;
@@ -29,8 +29,9 @@ internal static class DeviceIcons
 
     public static Color StateColor(BatteryReading? r) => r switch
     {
-        null or { Percent: null } => Gray,
+        null => Gray,
         { Status: ChargeStatus.Charging or ChargeStatus.Full } => Green,
+        { Percent: null } => Gray,
         { Percent: <= 20 } => Red,
         { Percent: <= 50 } => Amber,
         _ => White,
@@ -76,6 +77,9 @@ internal static class DeviceIcons
 
     private static string[] Glyph(DeviceKind kind, GlyphStyle style) => (kind, style) switch
     {
+        (DeviceKind.Headphone, _) => Headphone,
+        (DeviceKind.Controller, _) => Controller,
+        (DeviceKind.Battery, _) => Battery,
         (DeviceKind.Mouse, GlyphStyle.Outline) => MouseOutline,
         (DeviceKind.Mouse, GlyphStyle.Parts) => MouseParts,
         (DeviceKind.Mouse, GlyphStyle.Bar) => MouseShort,
@@ -87,6 +91,61 @@ internal static class DeviceIcons
     };
 
     private const string Empty = "................";
+
+    private static readonly string[] Headphone =
+    [
+        Empty,
+        ".....######.....",
+        "...##########...",
+        "..###......###..",
+        ".###........###.",
+        ".##..........##.",
+        ".##..........##.",
+        ".##..........##.",
+        ".#####....#####.",
+        ".#####....#####.",
+        ".#####....#####.",
+        ".#####....#####.",
+        ".#####....#####.",
+        "..####....####..",
+        Empty, Empty,
+    ];
+
+    private static readonly string[] Controller =
+    [
+        Empty, Empty, Empty,
+        "...##########...",
+        "..############..",
+        ".###.######.###.",
+        ".##...###.###.#.",
+        ".###.######.###.",
+        ".##############.",
+        "################",
+        "#####......#####",
+        "####........####",
+        ".##..........##.",
+        Empty, Empty, Empty,
+    ];
+
+    private static readonly string[] Battery =
+    [
+        Empty,
+        "......####......",
+        "...##########...",
+        "...##########...",
+        "...##......##...",
+        "...##......##...",
+        "...##......##...",
+        "...##......##...",
+        "...##......##...",
+        "...##.####.##...",
+        "...##.####.##...",
+        "...##.####.##...",
+        "...##......##...",
+        "...##########...",
+        "...##########...",
+        Empty,
+    ];
 
     private static readonly string[] MouseSolid =
     [
@@ -225,7 +284,9 @@ internal static class DeviceIcons
             ("sem leitura", null),
         ];
         string[] names = ["1 · cheio", "2 · contorno", "3 · peças", "4 · nível", "5 · barra"];
-        const int z = 4, big = 16 * z, pair = big * 2 + 10, colW = pair + 26, rowH = big + 26, left = 110, realW = 64, top = 40;
+        var kinds = Enum.GetValues<DeviceKind>();
+        const int big = 48, rowH = big + 26, left = 110, top = 40;
+        int colW = kinds.Length * (big + 10) + 16, realW = kinds.Length * 24 + 16;
 
         using var sheet = new Bitmap(left + realW + states.Length * colW + 10, top + names.Length * rowH);
         using var g = Graphics.FromImage(sheet);
@@ -245,13 +306,13 @@ internal static class DeviceIcons
             int y = top + row * rowH;
             var style = (GlyphStyle)row;
             g.DrawString(names[row], bold, Brushes.White, 10, y + big / 2 - 11);
-            for (int k = 0; k < 2; k++)
+            for (int k = 0; k < kinds.Length; k++)
             {
-                using (var real = RenderBitmap(states[0].Reading, (DeviceKind)k, style, 16))
+                using (var real = RenderBitmap(states[0].Reading, kinds[k], style, 16))
                     g.DrawImage(real, left + k * 24, y + big / 2 - 8, 16, 16);
                 for (int c = 0; c < states.Length; c++)
                 {
-                    using var icon = RenderBitmap(states[c].Reading, (DeviceKind)k, style, 16);
+                    using var icon = RenderBitmap(states[c].Reading, kinds[k], style, 16);
                     g.DrawImage(icon, left + realW + c * colW + k * (big + 10), y, big, big);
                 }
             }

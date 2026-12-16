@@ -38,7 +38,7 @@ internal static class BluetoothDeviceDiscovery
             }
 
             string name = bluetooth.Select(n => n.Name).FirstOrDefault(s => !string.IsNullOrWhiteSpace(s)) ?? "Bluetooth";
-            yield return new(group.Key, name, DeviceKind.Battery, bluetooth[0].ContainerId,
+            yield return new(group.Key, name, DeviceClassifier.Classify(group), bluetooth[0].ContainerId,
                 new BluetoothBatteryProvider(name, instances));
         }
     }
