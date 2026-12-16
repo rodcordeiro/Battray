@@ -8,7 +8,7 @@ Esta versão do [Battray](https://github.com/dellabeneta/Battray) acompanha peri
 
 Emparelhe o dispositivo no Windows e clique em **Atualizar agora**. A consulta funciona offline e depende do percentual exposto pelo Windows e pelo driver. O aplicativo também atualiza ao voltar da suspensão. O Windows pode fornecer um valor em cache. Uma leitura de 100% por si só não confirma carga completa.
 
-O Battray detectou o LIFT B e o KD-780 automaticamente. Os perfis do mesmo fone usam um único ícone quando o Windows informa um identificador de contêiner comum. Na primeira descoberta, dispositivos sem propriedade de bateria ficam de fora. Mesmo sem dispositivos visóveis, um ícone mantém o menu acessóvel. Veja o [relatório de validação](docs/validacao-bluetooth.md).
+O Battray detectou o LIFT B e o KD-780 automaticamente. Os perfis do mesmo fone usam um único ícone quando o Windows informa um identificador de contêiner comum. Na primeira descoberta, dispositivos sem propriedade de bateria ficam de fora. Mesmo sem dispositivos visíveis, um ícone mantém o menu acessível. Veja o [relatório de validação](docs/validacao-bluetooth.md).
 
 ![Ícones da bandeja em cada estado](docs/img/tray-icons.png)
 
