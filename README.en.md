@@ -4,7 +4,11 @@
 
 [Português](README.md) · **English**
 
-Shows the battery level of the **Logitech PRO X Superlight 2** mouse and the **AULA F75** keyboard in the Windows system tray, without G HUB or the AULA driver.
+This fork of [Battray](https://github.com/dellabeneta/Battray) monitors Bluetooth peripherals in the Windows tray alongside the Logitech PRO X Superlight 2 and AULA F75.
+
+Pair a device in Windows and click **Atualizar agora** to discover it. Battray reads the battery percentage exposed by Windows and the driver offline. It also refreshes after resume. A cached value may lag behind the device. A reading of 100% alone does not establish charging status.
+
+The LIFT B and KD-780 were detected automatically. Headphones share one icon across audio profiles when Windows supplies a common container ID. Devices without a battery property are skipped on first discovery. A menu icon remains available when no devices are visible. See the [validation report in Portuguese](docs/validacao-bluetooth.md).
 
 ![Tray icons in each state](docs/img/tray-icons.png)
 
@@ -22,7 +26,7 @@ The app's interface is in Brazilian Portuguese.
 
 ## Usage
 
-- **Hover over an icon:** shows the percentage, the status and the color legend.
+- **Hover over an icon:** shows the percentage, availability and the time of the last successful reading.
 - **Left-click:** reads the battery right away. Otherwise it reads every 2 minutes.
 - **Right-click:** opens a menu with the time of the last reading, *Atualizar agora* (refresh now), *Iniciar com o Windows* (start with Windows) and *Sair* (exit).
 
@@ -32,6 +36,8 @@ There is also a terminal version, which reads once and exits:
 > Battray-cli.exe
 Superlight 2: 89% (descarregando)
 AULA F75: 88% (descarregando)
+LIFT B: 70%
+KD-780: 90%
 ```
 
 ## Supported devices
@@ -42,14 +48,14 @@ AULA F75: 88% (descarregando)
 | Logitech PRO X Superlight 2 | USB cable | `046D:C094` |
 | AULA F75 | 2.4 GHz dongle | `3554:FA09` |
 
-The F75 is only read with its switch set to **2.4 GHz**. Bluetooth and wired modes are not supported. Other models from the same brands have not been tested.
+The F75 is only read with its switch set to **2.4 GHz**. Bluetooth and wired modes are not supported. The table lists dedicated USB providers.
 
 ## Build
 
 You need 64-bit Windows and the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ```powershell
-git clone https://github.com/dellabeneta/Battray.git
+git clone https://github.com/rodcordeiro/Battray.git
 cd Battray
 dotnet publish Battray.Tray -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o dist
 dotnet publish Battray.Cli -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o dist

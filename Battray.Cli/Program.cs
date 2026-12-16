@@ -1,21 +1,19 @@
-﻿using Battray.Providers;
+﻿using Battray.Devices;
+using Battray.Providers;
 
-// Lista de módulos. Para suportar um novo dispositivo, basta adicionar aqui.
-IBatteryProvider[] providers =
-[
-    new LogitechProvider(),
-    new AulaProvider(),
-];
-
-foreach (var provider in providers)
+foreach (var sample in new DeviceCatalog().Refresh())
 {
-    var r = provider.ReadBattery();
+    var r = sample.Reading;
     if (r is null)
     {
-        Console.WriteLine($"{provider.Name}: não encontrado / sem resposta");
+        Console.WriteLine($"{sample.Device.Name}: não encontrado / sem resposta");
         continue;
     }
-
+    if (sample.Dynamic)
+    {
+        Console.WriteLine($"{sample.Device.Name}: {r.Percent}%");
+        continue;
+    }
     string status = r.Status switch
     {
         ChargeStatus.Discharging => "descarregando",

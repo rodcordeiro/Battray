@@ -1,6 +1,6 @@
 ﻿# Battray
 
-Aplicativo Windows em C# e .NET 8. A bandeja WinForms e a CLI compartilham o Core. Entradas em `Battray.Tray/Program.cs` e `Battray.Cli/Program.cs`.
+Aplicativo Windows em C# e .NET 8. A bandeja WinForms e a CLI compartilham o catálogo Bluetooth e HID em `Battray.Core/Devices/DeviceCatalog.cs`. Entradas em `Battray.Tray/Program.cs` e `Battray.Cli/Program.cs`.
 
 ## Como usar este contexto
 

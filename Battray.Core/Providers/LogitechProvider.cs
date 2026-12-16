@@ -1,4 +1,4 @@
-﻿using HidSharp;
+using HidSharp;
 
 namespace Battray.Providers;
 
@@ -20,10 +20,13 @@ public sealed class LogitechProvider : IBatteryProvider
 
     private static readonly bool Debug = Environment.GetEnvironmentVariable("BATTRAY_DEBUG") == "1";
 
+    internal string? LastDevicePath { get; private set; }
+
     public string Name => "Superlight 2";
 
     public BatteryReading? ReadBattery()
     {
+        LastDevicePath = null;
         // 1) Cabo: com o cabo conectado o mouse vira um dispositivo USB próprio
         //    (046D:C094) e para de responder pelo receptor. Índice HID++ 0xFF = direto.
         var wired = Read(WiredPid, [0xFF]);
@@ -38,6 +41,7 @@ public sealed class LogitechProvider : IBatteryProvider
         var hid = DeviceList.Local.GetHidDevices(LogitechVid, pid)
             .FirstOrDefault(d => { try { return d.GetMaxOutputReportLength() == 20; } catch { return false; } });
         if (hid is null) return null;
+        LastDevicePath = hid.DevicePath;
 
         HidStream stream;
         try { stream = hid.Open(); } catch { return null; }
