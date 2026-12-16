@@ -16,10 +16,13 @@ internal static class WindowsDeviceProperties
     private static readonly Guid Container = new("78c34fc8-104a-4aca-9ea4-524d52996e57");
     private static readonly Guid Computer = new("00000000-0000-0000-ffff-ffffffffffff");
     private static readonly PropertyKey ContainerId = new(new("8c7ed206-3f8a-4827-b3ab-ae9e1faefc6c"), 2);
+    private static readonly PropertyKey IsPresent = new(new("540b947e-8b40-45bc-a8a2-6a0b894cbda2"), 5);
+    private static readonly PropertyKey Connected = new(Container, 55);
     private static readonly PropertyKey Battery = new(new("104ea319-6ee2-4701-bd47-8ddbf425bbe5"), 2);
 
-    public static List<DeviceNode> Enumerate()
+    public static List<DeviceNode> Enumerate(out bool incomplete)
     {
+        incomplete = false;
         const uint presentAllClasses = 0x02 | 0x04;
         using var set = SetupDiGetClassDevsW(0, 0, 0, presentAllClasses);
         if (set.IsInvalid) throw new Win32Exception(Marshal.GetLastWin32Error());
@@ -39,6 +42,7 @@ internal static class WindowsDeviceProperties
             if (!SetupDiGetDeviceInstanceIdW(set, ref info, id, (uint)id.Capacity, out _))
             {
                 Trace.TraceWarning("Instância PnP indisponível durante a enumeração.");
+                incomplete = true;
                 continue;
             }
 
@@ -48,7 +52,7 @@ internal static class WindowsDeviceProperties
             var bytes = Read(ContainerId, 0x0d);
             Guid container = bytes.Length == 16 ? new Guid(bytes) : Guid.Empty;
             string name = Text(new(Device, 14));
-            var state = Read(new(Container, 55), 0x11);
+            var state = Read(Connected, 0x11);
             bool? connected = state.Length == 1 ? state[0] != 0 : null;
             nodes.Add(new(id.ToString(), container == Guid.Empty || container == Computer ? null : container,
                 info.ClassGuid, name.Length > 0 ? name : Text(new(Device, 2)),
@@ -63,7 +67,11 @@ internal static class WindowsDeviceProperties
         using var set = SetupDiCreateDeviceInfoList(0, 0);
         var info = DeviceInfo.Create();
         if (set.IsInvalid || !SetupDiOpenDeviceInfoW(set, instanceId, 0, 0, ref info)) return null;
-        return Percent(Property(set, ref info, Battery, 3, new byte[16]));
+        var buffer = new byte[16];
+        // Uma instância removida ainda pode expor a bateria em cache.
+        if (Property(set, ref info, IsPresent, 0x11, buffer) is not [> 0] ||
+            Property(set, ref info, Connected, 0x11, buffer) is [0]) return null;
+        return Percent(Property(set, ref info, Battery, 3, buffer));
     }
 
     internal static int? Percent(ReadOnlySpan<byte> value)
