@@ -6,7 +6,7 @@
 
 | Pasta | Conteúdo |
 |---|---|
-| `Battray.Core` | cat?logo, descoberta PnP e provedores |
+| `Battray.Core` | catálogo, descoberta PnP e provedores |
 | `Battray.Tray` | aplicativo de bandeja (WinForms) |
 | `Battray.Cli` | versão de terminal |
 | `assets` | ícone do programa e o gerador dele (`IconGen`) |
@@ -15,9 +15,9 @@ A versão, a empresa e os direitos autorais dos executáveis ficam em `Directory
 
 ## Adicionar um dispositivo
 
-Para Bluetooth, consulte `Windows/WindowsDeviceProperties.cs` e `Discovery/BluetoothDeviceDiscovery.cs` no Core. A SetupAPI consulta n?s presentes de todas as classes. O KD-780 informa a categoria em Bluetooth e a bateria em System. Agrupe pelo `ContainerId` v?lido ou use a inst?ncia como alternativa. Mantenha identificadores f?sicos fora dos logs.
+Para Bluetooth, consulte `Windows/WindowsDeviceProperties.cs` e `Discovery/BluetoothDeviceDiscovery.cs` no Core. A SetupAPI consulta nós presentes de todas as classes. O KD-780 informa a categoria em Bluetooth e a bateria em System. Agrupe pelo `ContainerId` válido ou use a instância como alternativa. Mantenha identificadores físicos fora dos logs.
 
-Para um protocolo espec?fico, implemente `IBatteryProvider` e registre-o em `Devices/DeviceCatalog.cs` para os dois clientes. Retorne null para leitura indispon?vel. Preserve zero como percentual v?lido. Confira a CLI e a bandeja seguindo o [relat?rio de valida??o](validacao-bluetooth.md).
+Para um protocolo específico, implemente `IBatteryProvider` e registre-o em `Devices/DeviceCatalog.cs` para os dois clientes. Retorne null para leitura indisponível. Preserve zero como percentual válido. Confira a CLI e a bandeja seguindo o [relatório de validação](validacao-bluetooth.md).
 
 ## Leitura do Superlight 2
 

@@ -4,11 +4,11 @@
 
 **Português** · [English](README.en.md)
 
-Esta vers?o do [Battray](https://github.com/dellabeneta/Battray) acompanha perif?ricos Bluetooth na bandeja do Windows junto com o Logitech PRO X Superlight 2 e o AULA F75.
+Esta versão do [Battray](https://github.com/dellabeneta/Battray) acompanha periféricos Bluetooth na bandeja do Windows junto com o Logitech PRO X Superlight 2 e o AULA F75.
 
-Emparelhe o dispositivo no Windows e clique em **Atualizar agora**. A consulta funciona offline e depende do percentual exposto pelo Windows e pelo driver. O aplicativo tamb?m atualiza ao voltar da suspens?o. O Windows pode fornecer um valor em cache. Uma leitura de 100% por si s? n?o confirma carga completa.
+Emparelhe o dispositivo no Windows e clique em **Atualizar agora**. A consulta funciona offline e depende do percentual exposto pelo Windows e pelo driver. O aplicativo também atualiza ao voltar da suspensão. O Windows pode fornecer um valor em cache. Uma leitura de 100% por si só não confirma carga completa.
 
-O Battray detectou o LIFT B e o KD-780 automaticamente. Os perfis do mesmo fone usam um ?nico ?cone quando o Windows informa um identificador de cont?iner comum. Na primeira descoberta, dispositivos sem propriedade de bateria ficam de fora. Mesmo sem dispositivos vis?veis, um ?cone mant?m o menu acess?vel. Veja o [relat?rio de valida??o](docs/validacao-bluetooth.md).
+O Battray detectou o LIFT B e o KD-780 automaticamente. Os perfis do mesmo fone usam um único ícone quando o Windows informa um identificador de contêiner comum. Na primeira descoberta, dispositivos sem propriedade de bateria ficam de fora. Mesmo sem dispositivos visóveis, um ícone mantém o menu acessóvel. Veja o [relatório de validação](docs/validacao-bluetooth.md).
 
 ![Ícones da bandeja em cada estado](docs/img/tray-icons.png)
 
@@ -24,7 +24,7 @@ Cada dispositivo tem um ícone, e a cor indica o nível:
 
 ## Como usar
 
-- **Parar o mouse sobre o ícone:** mostra a porcentagem, a disponibilidade e o hor?rio da ?ltima leitura v?lida.
+- **Parar o mouse sobre o ícone:** mostra a porcentagem, a disponibilidade e o horário da última leitura válida.
 - **Clicar com o botão esquerdo:** lê a bateria na hora. Sem clicar, a leitura acontece a cada 2 minutos.
 - **Clicar com o botão direito:** abre o menu com a hora da última leitura, *Atualizar agora*, *Iniciar com o Windows* e *Sair*.
 
@@ -46,7 +46,7 @@ KD-780: 90%
 | Logitech PRO X Superlight 2 | cabo USB | `046D:C094` |
 | AULA F75 | dongle 2.4 GHz | `3554:FA09` |
 
-O F75 só é lido com a chave em **2.4 GHz**. Os modos Bluetooth e cabo não são suportados. Outros modelos das mesmas marcas não foram testados.
+O F75 só é lido com a chave em **2.4 GHz**. Os modos Bluetooth e cabo não são suportados. A tabela lista as integrações USB específicas.
 
 ## Compilar
 

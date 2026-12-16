@@ -32,6 +32,8 @@ O processo publicado atingiu `WaitForInputIdle` em 502 ms. Esse indicador mede a
 
 A média de CPU ficou próxima da meta de 0,5%. A janela incluiu uma atualização periódica e terminou com 22 handles a mais que no início. É preciso acompanhar vários ciclos para avaliar se há acúmulo de recursos.
 
+Em uma verificação WinForms separada, 60 atualizações manuais sequenciais mantiveram os mesmos dois objetos de ícone. A cada dez atualizações, a contagem de handles foi de 399, 396, 396, 397, 397 e 397.
+
 ## Pendências de homologação física
 
 Repetir em Windows 10 e 11 com o Superlight 2 e o AULA F75 disponíveis. Cobrir suspensão e retomada, repouso, desconexão e reconexão reais, alternância entre chamadas e música, inicialização com o Windows e comparação simultânea com Configurações Bluetooth. Verificar as cores do fone na bandeja com bateria baixa e ausência de leitura. Ainda faltam dez dispositivos físicos simultâneos e execução prolongada.
