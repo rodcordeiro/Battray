@@ -21,12 +21,16 @@ public sealed class AulaProvider : IBatteryProvider
     private const byte CmdQuery = 0x05;
     private const byte MsgBattery = 0x0A;
 
+    internal string? LastDevicePath { get; private set; }
+
     public string Name => "AULA F75";
 
     public BatteryReading? ReadBattery()
     {
+        LastDevicePath = null;
         var dev = DeviceList.Local.GetHidDevices(Vid, Pid).FirstOrDefault(IsVendorChannel);
         if (dev is null) return null;
+        LastDevicePath = dev.DevicePath;
 
         HidStream s;
         try { s = dev.Open(); } catch { return null; }
