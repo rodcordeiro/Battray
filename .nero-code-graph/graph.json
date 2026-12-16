@@ -1,0 +1,2409 @@
+{
+  "schemaVersion": 1,
+  "target": {
+    "repoKey": "battray",
+    "rootLabel": "Battray"
+  },
+  "builtAt": "2026-12-16T14:55:53.735Z",
+  "sourceFingerprint": "92c06e3881829fec",
+  "extractorId": "dotnet-ast",
+  "extractorVersion": "0.1.2",
+  "nodes": [
+    {
+      "id": "file:Battray.Cli/Program.cs#Program.cs",
+      "kind": "file",
+      "name": "Program.cs",
+      "location": {
+        "file": "Battray.Cli/Program.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "file",
+      "name": "AulaProvider.cs",
+      "location": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Core/Providers/AulaProvider.cs#AulaProvider",
+      "kind": "class",
+      "name": "AulaProvider",
+      "location": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 16
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/AulaProvider.cs#ReadBattery",
+      "kind": "method",
+      "name": "ReadBattery",
+      "location": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 26
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/AulaProvider.cs#IsVendorChannel",
+      "kind": "method",
+      "name": "IsVendorChannel",
+      "location": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 66
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/AulaProvider.cs#Checksum",
+      "kind": "method",
+      "name": "Checksum",
+      "location": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 76
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "file",
+      "name": "IBatteryProvider.cs",
+      "location": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider",
+      "kind": "class",
+      "name": "IBatteryProvider",
+      "location": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 16
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/IBatteryProvider.cs#ReadBattery",
+      "kind": "method",
+      "name": "ReadBattery",
+      "location": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 22
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "file",
+      "name": "LogitechProvider.cs",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "kind": "class",
+      "name": "LogitechProvider",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 9
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#ReadBattery",
+      "kind": "method",
+      "name": "ReadBattery",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 25
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "method",
+      "name": "Read",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 36
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#TryUnifiedBattery",
+      "kind": "method",
+      "name": "TryUnifiedBattery",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 67
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryStatus",
+      "kind": "method",
+      "name": "TryBatteryStatus",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 86
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryVoltage",
+      "kind": "method",
+      "name": "TryBatteryVoltage",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 104
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "kind": "method",
+      "name": "GetFeatureIndex",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 117
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "method",
+      "name": "Request",
+      "location": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 123
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "kind": "file",
+      "name": "DeviceIcons.cs",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "kind": "class",
+      "name": "DeviceIcons",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 20
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/DeviceIcons.cs#StateColor",
+      "kind": "method",
+      "name": "StateColor",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 29
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/DeviceIcons.cs#Render",
+      "kind": "method",
+      "name": "Render",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 38
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "kind": "method",
+      "name": "RenderBitmap",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 44
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/DeviceIcons.cs#Glyph",
+      "kind": "method",
+      "name": "Glyph",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 76
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "kind": "method",
+      "name": "SaveSheet",
+      "location": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 215
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "kind": "file",
+      "name": "IconRenderer.cs",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "kind": "class",
+      "name": "IconRenderer",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 19
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/IconRenderer.cs#PixelFont",
+      "kind": "class",
+      "name": "PixelFont",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 180
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#DestroyIcon",
+      "kind": "method",
+      "name": "DestroyIcon",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 31
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#Render",
+      "kind": "method",
+      "name": "Render",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 33
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#ToIcon",
+      "kind": "method",
+      "name": "ToIcon",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 40
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "kind": "method",
+      "name": "RenderBitmap",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 51
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#StateColor",
+      "kind": "method",
+      "name": "StateColor",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 102
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#FillBlock",
+      "kind": "method",
+      "name": "FillBlock",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 110
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#DrawVector",
+      "kind": "method",
+      "name": "DrawVector",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 120
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "method",
+      "name": "DrawCheck",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 144
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#RoundedRect",
+      "kind": "method",
+      "name": "RoundedRect",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 163
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/IconRenderer.cs#Draw",
+      "kind": "method",
+      "name": "Draw",
+      "location": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 200
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "kind": "file",
+      "name": "Preview.cs",
+      "location": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/Preview.cs#Preview",
+      "kind": "class",
+      "name": "Preview",
+      "location": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 8
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/Preview.cs#Label",
+      "kind": "method",
+      "name": "Label",
+      "location": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 21
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/Preview.cs#Save",
+      "kind": "method",
+      "name": "Save",
+      "location": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 32
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/Preview.cs#RunDemo",
+      "kind": "method",
+      "name": "RunDemo",
+      "location": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 60
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Tray/Program.cs#Program.cs",
+      "kind": "file",
+      "name": "Program.cs",
+      "location": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/Program.cs#Program",
+      "kind": "class",
+      "name": "Program",
+      "location": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 3
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/Program.cs#Main",
+      "kind": "method",
+      "name": "Main",
+      "location": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 6
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "kind": "file",
+      "name": "TrayContext.cs",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "kind": "class",
+      "name": "TrayContext",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 10
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:Battray.Tray/TrayContext.cs#AutoStart",
+      "kind": "class",
+      "name": "AutoStart",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 162
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#RefreshNow",
+      "kind": "method",
+      "name": "RefreshNow",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 82
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#RefreshAll",
+      "kind": "method",
+      "name": "RefreshAll",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 88
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#RefreshOne",
+      "kind": "method",
+      "name": "RefreshOne",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 107
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#Show",
+      "kind": "method",
+      "name": "Show",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 119
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#StatusText",
+      "kind": "method",
+      "name": "StatusText",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 135
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#OnDisplayChanged",
+      "kind": "method",
+      "name": "OnDisplayChanged",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 144
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#ExitThreadCore",
+      "kind": "method",
+      "name": "ExitThreadCore",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 146
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:Battray.Tray/TrayContext.cs#Set",
+      "kind": "method",
+      "name": "Set",
+      "location": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 176
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "file:assets/IconGen/Program.cs#Program.cs",
+      "kind": "file",
+      "name": "Program.cs",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 1
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:assets/IconGen/Program.cs#Art",
+      "kind": "class",
+      "name": "Art",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 26
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "class:assets/IconGen/Program.cs#IcoWriter",
+      "kind": "class",
+      "name": "IcoWriter",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 102
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#B",
+      "kind": "method",
+      "name": "B",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 29
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Render",
+      "kind": "method",
+      "name": "Render",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 31
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Large",
+      "kind": "method",
+      "name": "Large",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 43
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Small",
+      "kind": "method",
+      "name": "Small",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 54
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Mouse",
+      "kind": "method",
+      "name": "Mouse",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 66
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "method",
+      "name": "Fill",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 83
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#RoundRect",
+      "kind": "method",
+      "name": "RoundRect",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 89
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Save",
+      "kind": "method",
+      "name": "Save",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 105
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Png",
+      "kind": "method",
+      "name": "Png",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 122
+      },
+      "language": "csharp"
+    },
+    {
+      "id": "method:assets/IconGen/Program.cs#Dib",
+      "kind": "method",
+      "name": "Dib",
+      "location": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 129
+      },
+      "language": "csharp"
+    }
+  ],
+  "edges": [
+    {
+      "from": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "to": "class:Battray.Core/Providers/AulaProvider.cs#AulaProvider",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 16
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/AulaProvider.cs#AulaProvider",
+      "to": "method:Battray.Core/Providers/AulaProvider.cs#ReadBattery",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 26
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/AulaProvider.cs#AulaProvider",
+      "to": "method:Battray.Core/Providers/AulaProvider.cs#IsVendorChannel",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 66
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/AulaProvider.cs#AulaProvider",
+      "to": "method:Battray.Core/Providers/AulaProvider.cs#Checksum",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 76
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "to": "class:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 16
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider",
+      "to": "method:Battray.Core/Providers/IBatteryProvider.cs#ReadBattery",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 22
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "to": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 9
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#ReadBattery",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 25
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 36
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryUnifiedBattery",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 67
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryStatus",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 86
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryVoltage",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 104
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 117
+      }
+    },
+    {
+      "from": "class:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 123
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 20
+      }
+    },
+    {
+      "from": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "to": "method:Battray.Tray/DeviceIcons.cs#StateColor",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 29
+      }
+    },
+    {
+      "from": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "to": "method:Battray.Tray/DeviceIcons.cs#Render",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 38
+      }
+    },
+    {
+      "from": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "to": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 44
+      }
+    },
+    {
+      "from": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "to": "method:Battray.Tray/DeviceIcons.cs#Glyph",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 76
+      }
+    },
+    {
+      "from": "class:Battray.Tray/DeviceIcons.cs#DeviceIcons",
+      "to": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 215
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 19
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "class:Battray.Tray/IconRenderer.cs#PixelFont",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 180
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#DestroyIcon",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 31
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#Render",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 33
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#ToIcon",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 40
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 51
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#StateColor",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 102
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#FillBlock",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 110
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawVector",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 120
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 144
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#IconRenderer",
+      "to": "method:Battray.Tray/IconRenderer.cs#RoundedRect",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 163
+      }
+    },
+    {
+      "from": "class:Battray.Tray/IconRenderer.cs#PixelFont",
+      "to": "method:Battray.Tray/IconRenderer.cs#Draw",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 200
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "class:Battray.Tray/Preview.cs#Preview",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 8
+      }
+    },
+    {
+      "from": "class:Battray.Tray/Preview.cs#Preview",
+      "to": "method:Battray.Tray/Preview.cs#Label",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 21
+      }
+    },
+    {
+      "from": "class:Battray.Tray/Preview.cs#Preview",
+      "to": "method:Battray.Tray/Preview.cs#Save",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 32
+      }
+    },
+    {
+      "from": "class:Battray.Tray/Preview.cs#Preview",
+      "to": "method:Battray.Tray/Preview.cs#RunDemo",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 60
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Program.cs#Program.cs",
+      "to": "class:Battray.Tray/Program.cs#Program",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 3
+      }
+    },
+    {
+      "from": "class:Battray.Tray/Program.cs#Program",
+      "to": "method:Battray.Tray/Program.cs#Main",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 6
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 10
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "class:Battray.Tray/TrayContext.cs#AutoStart",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 162
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshNow",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 82
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshAll",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 88
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshOne",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 107
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#Show",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 119
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#StatusText",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 135
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#OnDisplayChanged",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 144
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#TrayContext",
+      "to": "method:Battray.Tray/TrayContext.cs#ExitThreadCore",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 146
+      }
+    },
+    {
+      "from": "class:Battray.Tray/TrayContext.cs#AutoStart",
+      "to": "method:Battray.Tray/TrayContext.cs#Set",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 176
+      }
+    },
+    {
+      "from": "file:assets/IconGen/Program.cs#Program.cs",
+      "to": "class:assets/IconGen/Program.cs#Art",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 26
+      }
+    },
+    {
+      "from": "file:assets/IconGen/Program.cs#Program.cs",
+      "to": "class:assets/IconGen/Program.cs#IcoWriter",
+      "kind": "contains",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 102
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#B",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 29
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#Render",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 31
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#Large",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 43
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#Small",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 54
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#Mouse",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 66
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 83
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#Art",
+      "to": "method:assets/IconGen/Program.cs#RoundRect",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 89
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#IcoWriter",
+      "to": "method:assets/IconGen/Program.cs#Save",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 105
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#IcoWriter",
+      "to": "method:assets/IconGen/Program.cs#Png",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 122
+      }
+    },
+    {
+      "from": "class:assets/IconGen/Program.cs#IcoWriter",
+      "to": "method:assets/IconGen/Program.cs#Dib",
+      "kind": "method",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 129
+      }
+    },
+    {
+      "from": "file:Battray.Cli/Program.cs#Program.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Cli/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Cli/Program.cs#Program.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Cli/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Cli/Program.cs#Program.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Cli/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/IBatteryProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 4
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 4
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 4
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Tray/Program.cs#Program.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "to": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 5
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 5
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 5
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Tray/Program.cs#Program.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "to": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 3
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 3
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 3
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Tray/Program.cs#Program.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "to": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Program.cs#Program.cs",
+      "to": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Program.cs#Program.cs",
+      "to": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Program.cs#Program.cs",
+      "to": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/Program.cs#Program.cs",
+      "to": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Core/Providers/AulaProvider.cs#AulaProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Core/Providers/IBatteryProvider.cs#IBatteryProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Core/Providers/LogitechProvider.cs#LogitechProvider.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Tray/DeviceIcons.cs#DeviceIcons.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Tray/IconRenderer.cs#IconRenderer.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Tray/Preview.cs#Preview.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "file:Battray.Tray/TrayContext.cs#TrayContext.cs",
+      "to": "file:Battray.Tray/Program.cs#Program.cs",
+      "kind": "imports",
+      "provenance": "INFERRED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 1
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/AulaProvider.cs#ReadBattery",
+      "to": "method:Battray.Core/Providers/AulaProvider.cs#Checksum",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 40
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/AulaProvider.cs#ReadBattery",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 48
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/AulaProvider.cs#ReadBattery",
+      "to": "method:Battray.Core/Providers/AulaProvider.cs#Checksum",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/AulaProvider.cs",
+        "line": 54
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#ReadBattery",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 29
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#ReadBattery",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 33
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryUnifiedBattery",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 56
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryStatus",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 56
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryVoltage",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 60
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryUnifiedBattery",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 69
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryUnifiedBattery",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 72
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryStatus",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 88
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryStatus",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 91
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryVoltage",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 106
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#TryBatteryVoltage",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 109
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#GetFeatureIndex",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 119
+      }
+    },
+    {
+      "from": "method:Battray.Core/Providers/LogitechProvider.cs#Request",
+      "to": "method:Battray.Core/Providers/LogitechProvider.cs#Read",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "Battray.Core/Providers/LogitechProvider.cs",
+        "line": 142
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#Render",
+      "to": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 40
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#Render",
+      "to": "method:Battray.Tray/IconRenderer.cs#ToIcon",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 41
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "to": "method:Battray.Tray/DeviceIcons.cs#Glyph",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 51
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "to": "method:Battray.Tray/DeviceIcons.cs#StateColor",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 54
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "to": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 249
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "to": "method:Battray.Tray/DeviceIcons.cs#RenderBitmap",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 253
+      }
+    },
+    {
+      "from": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "to": "method:Battray.Tray/Preview.cs#Save",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "Battray.Tray/DeviceIcons.cs",
+        "line": 258
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#Render",
+      "to": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 36
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#Render",
+      "to": "method:Battray.Tray/IconRenderer.cs#ToIcon",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 37
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#ToIcon",
+      "to": "method:Battray.Tray/IconRenderer.cs#DestroyIcon",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 48
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#StateColor",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 57
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 64
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#Draw",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 65
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 72
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#Draw",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 73
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#FillBlock",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 81
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 82
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#Draw",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 83
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 87
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawVector",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 88
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#FillBlock",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 93
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawCheck",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 94
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "to": "method:Battray.Tray/IconRenderer.cs#DrawVector",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 95
+      }
+    },
+    {
+      "from": "method:Battray.Tray/IconRenderer.cs#FillBlock",
+      "to": "method:Battray.Tray/IconRenderer.cs#RoundedRect",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/IconRenderer.cs",
+        "line": 113
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Preview.cs#Save",
+      "to": "method:Battray.Tray/IconRenderer.cs#RenderBitmap",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 51
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Preview.cs#Save",
+      "to": "method:Battray.Tray/Preview.cs#Save",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 56
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Preview.cs#RunDemo",
+      "to": "method:Battray.Tray/IconRenderer.cs#Render",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 68
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Preview.cs#RunDemo",
+      "to": "method:Battray.Tray/Preview.cs#Label",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 69
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Preview.cs#RunDemo",
+      "to": "method:Battray.Tray/IconRenderer.cs#Render",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Preview.cs",
+        "line": 82
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Program.cs#Main",
+      "to": "method:Battray.Tray/Preview.cs#Save",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 9
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Program.cs#Main",
+      "to": "method:Battray.Tray/DeviceIcons.cs#SaveSheet",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 10
+      }
+    },
+    {
+      "from": "method:Battray.Tray/Program.cs#Main",
+      "to": "method:Battray.Tray/Preview.cs#RunDemo",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/Program.cs",
+        "line": 12
+      }
+    },
+    {
+      "from": "method:Battray.Tray/TrayContext.cs#RefreshNow",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshAll",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 85
+      }
+    },
+    {
+      "from": "method:Battray.Tray/TrayContext.cs#RefreshAll",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshOne",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 98
+      }
+    },
+    {
+      "from": "method:Battray.Tray/TrayContext.cs#RefreshOne",
+      "to": "method:Battray.Tray/TrayContext.cs#Show",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 116
+      }
+    },
+    {
+      "from": "method:Battray.Tray/TrayContext.cs#Show",
+      "to": "method:Battray.Tray/DeviceIcons.cs#Render",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 122
+      }
+    },
+    {
+      "from": "method:Battray.Tray/TrayContext.cs#OnDisplayChanged",
+      "to": "method:Battray.Tray/TrayContext.cs#RefreshAll",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "Battray.Tray/TrayContext.cs",
+        "line": 144
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Render",
+      "to": "method:assets/IconGen/Program.cs#Small",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 38
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Render",
+      "to": "method:assets/IconGen/Program.cs#Large",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 39
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Large",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 45
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Large",
+      "to": "method:assets/IconGen/Program.cs#Mouse",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 46
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Large",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 49
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Large",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 50
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Large",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 51
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Small",
+      "to": "method:assets/IconGen/Program.cs#Fill",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 56
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Small",
+      "to": "method:assets/IconGen/Program.cs#Mouse",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 57
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Mouse",
+      "to": "method:assets/IconGen/Program.cs#RoundRect",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 68
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Mouse",
+      "to": "method:assets/IconGen/Program.cs#Save",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 76
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Fill",
+      "to": "method:assets/IconGen/Program.cs#RoundRect",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 85
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Save",
+      "to": "method:assets/IconGen/Program.cs#Png",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 107
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Save",
+      "to": "method:assets/IconGen/Program.cs#Dib",
+      "kind": "calls",
+      "provenance": "EXTRACTED",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 107
+      }
+    },
+    {
+      "from": "method:assets/IconGen/Program.cs#Png",
+      "to": "method:assets/IconGen/Program.cs#Save",
+      "kind": "calls",
+      "provenance": "AMBIGUOUS",
+      "evidence": {
+        "file": "assets/IconGen/Program.cs",
+        "line": 125
+      }
+    }
+  ],
+  "stats": {
+    "nodeCount": 70,
+    "edgeCount": 169
+  }
+}
